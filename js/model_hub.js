@@ -120,7 +120,8 @@ app.registerExtension({
                 name: "ComfyUI.ModelHub.Toolbar",
                 actionBarButtons: [{
                     icon: "icon-[lucide--package]", tooltip: text().title,
-                    class: "comfy-model-hub-button", onClick: () => void open(),
+                    class: "comfy-model-hub-button comfy-model-hub-toolbar-button",
+                    onClick: () => void open(),
                 }],
             });
         }
